@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="870" viewBox="0 0 1400 870" role="img" aria-labelledby="title description">
+  <title id="title">SWYNEX sample execution snapshot</title>
+  <desc id="description">Running analyze_alerts.py processed 24 synthetic alerts into 9 groups. The table shows all nine generated window and asset counts with severity.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8fbff"/>
+      <stop offset="1" stop-color="#eef5fb"/>
+    </linearGradient>
+    <style>
+      text { font-family: "Segoe UI", Arial, sans-serif; }
+      .title { fill: #102a43; font-size: 32px; font-weight: 700; }
+      .subtitle { fill: #52677b; font-size: 17px; }
+      .terminal { fill: #f0fdf4; font-family: Consolas, "Courier New", monospace; font-size: 20px; }
+      .label { fill: #52677b; font-size: 14px; font-weight: 700; letter-spacing: 1px; }
+      .metric { fill: #102a43; font-size: 28px; font-weight: 700; }
+      .tablehead { fill: #fff; font-size: 15px; font-weight: 700; }
+      .cell { fill: #243b53; font-size: 16px; }
+      .muted { fill: #52677b; font-size: 14px; }
+    </style>
+  </defs>
+  <rect width="1400" height="870" rx="24" fill="url(#background)"/>
+  <text x="64" y="66" class="title">Sample run · generated output</text>
+  <text x="64" y="98" class="subtitle">Captured from the project's bundled 24-row synthetic input</text>
+
+  <rect x="64" y="128" width="1272" height="118" rx="16" fill="#102a43"/>
+  <circle cx="92" cy="155" r="7" fill="#fb7185"/>
+  <circle cx="116" cy="155" r="7" fill="#fbbf24"/>
+  <circle cx="140" cy="155" r="7" fill="#34d399"/>
+  <text x="88" y="192" class="terminal">&gt; python analyze_alerts.py</text>
+  <text x="88" y="222" class="terminal">Processed 24 valid alerts into 9 groups.</text>
+
+  <g>
+    <rect x="64" y="270" width="396" height="92" rx="16" fill="#fff" stroke="#d6e2ec" stroke-width="2"/>
+    <text x="88" y="303" class="label">INPUT ALERTS</text>
+    <text x="88" y="340" class="metric">24</text>
+    <rect x="482" y="270" width="396" height="92" rx="16" fill="#fff" stroke="#d6e2ec" stroke-width="2"/>
+    <text x="506" y="303" class="label">TIME WINDOWS</text>
+    <text x="506" y="340" class="metric">3 × 8 hours</text>
+    <rect x="900" y="270" width="436" height="92" rx="16" fill="#fff" stroke="#d6e2ec" stroke-width="2"/>
+    <text x="924" y="303" class="label">OUTPUT GROUPS</text>
+    <text x="924" y="340" class="metric">9</text>
+  </g>
+
+  <text x="64" y="407" class="label">OUTPUT PREVIEW · alert_analysis_output.csv</text>
+  <rect x="64" y="426" width="1272" height="52" rx="10" fill="#0e7490"/>
+  <text x="88" y="459" class="tablehead">TIME WINDOW (UTC)</text>
+  <text x="570" y="459" class="tablehead">ASSET</text>
+  <text x="780" y="459" class="tablehead">ALERTS</text>
+  <text x="1000" y="459" class="tablehead">HIGHEST SEVERITY</text>
+
+  <g>
+    <rect x="64" y="478" width="1272" height="38" fill="#fff"/>
+    <rect x="64" y="554" width="1272" height="38" fill="#fff"/>
+    <rect x="64" y="630" width="1272" height="38" fill="#fff"/>
+    <rect x="64" y="706" width="1272" height="38" fill="#fff"/>
+    <rect x="64" y="782" width="1272" height="38" fill="#fff"/>
+    <path d="M64 516H1336M64 554H1336M64 592H1336M64 630H1336M64 668H1336M64 706H1336M64 744H1336M64 782H1336M64 820H1336" stroke="#d6e2ec" stroke-width="1"/>
+
+    <text x="88" y="504" class="cell">2026-01-01 08:00</text>
+    <text x="570" y="504" class="cell">LAB-01</text>
+    <text x="780" y="504" class="cell">2</text>
+    <text x="1000" y="504" class="cell">medium</text>
+    <text x="88" y="542" class="cell">2026-01-01 08:00</text>
+    <text x="570" y="542" class="cell">LAB-02</text>
+    <text x="780" y="542" class="cell">2</text>
+    <text x="1000" y="542" class="cell">medium</text>
+    <text x="88" y="580" class="cell">2026-01-01 08:00</text>
+    <text x="570" y="580" class="cell">LAB-03</text>
+    <text x="780" y="580" class="cell">4</text>
+    <text x="1000" y="580" class="cell">medium</text>
+    <text x="88" y="618" class="cell">2026-01-01 16:00</text>
+    <text x="570" y="618" class="cell">LAB-01</text>
+    <text x="780" y="618" class="cell">3</text>
+    <text x="1000" y="618" class="cell">high</text>
+    <text x="88" y="656" class="cell">2026-01-01 16:00</text>
+    <text x="570" y="656" class="cell">LAB-02</text>
+    <text x="780" y="656" class="cell">4</text>
+    <text x="1000" y="656" class="cell">high</text>
+    <text x="88" y="694" class="cell">2026-01-01 16:00</text>
+    <text x="570" y="694" class="cell">LAB-03</text>
+    <text x="780" y="694" class="cell">1</text>
+    <text x="1000" y="694" class="cell">medium</text>
+    <text x="88" y="732" class="cell">2026-01-02 00:00</text>
+    <text x="570" y="732" class="cell">LAB-01</text>
+    <text x="780" y="732" class="cell">4</text>
+    <text x="1000" y="732" class="cell">high</text>
+    <text x="88" y="770" class="cell">2026-01-02 00:00</text>
+    <text x="570" y="770" class="cell">LAB-02</text>
+    <text x="780" y="770" class="cell">1</text>
+    <text x="1000" y="770" class="cell">high</text>
+    <text x="88" y="808" class="cell">2026-01-02 00:00</text>
+    <text x="570" y="808" class="cell">LAB-03</text>
+    <text x="780" y="808" class="cell">3</text>
+    <text x="1000" y="808" class="cell">high</text>
+  </g>
+  <text x="64" y="850" class="muted">All values are synthetic; output rows are sorted by time window and asset.</text>
+</svg>
