@@ -1,0 +1,1 @@
+# swynex-inventory-alerts
